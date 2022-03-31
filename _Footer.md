@@ -1,0 +1,1 @@
+- [Bidmad Privacy Policy](https://bidmad.net/privacy_policy.html)

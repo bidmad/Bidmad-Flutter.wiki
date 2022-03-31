@@ -1,0 +1,3 @@
+* Document
+   - Apple privacy survey([KOR](https://github.com/bidmad/Bidmad-Flutter/wiki/Apple-privacy-survey%5BKOR%5D)|[ENG](https://github.com/bidmad/Bidmad-Flutter/wiki/Apple-privacy-survey%5BENG%5D))
+   - AD_ID Permission Guide for Android12 Target App ([KOR](https://github.com/bidmad/Bidmad-Flutter/wiki/Apple-privacy-survey%5BKOR%5D)|[ENG](https://github.com/bidmad/Bidmad-Flutter/wiki/AD_ID-Permission-Guide%5BENG%5D))

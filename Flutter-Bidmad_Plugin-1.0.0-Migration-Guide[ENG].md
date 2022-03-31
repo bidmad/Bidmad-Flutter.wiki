@@ -63,5 +63,5 @@ If you previously used Bidmad Plugin with version lower than 1.0.0, please follo
     ![Bidmad-Migration-Guide-Flutter](https://i.imgur.com/L6h3gua.png)<br>
 2.  <b>Delete</b> the registration codes in AppDelegate file, as below.<br>
     ![Bidmad-Migration-Guide-Flutter](https://i.imgur.com/UtJXmQv.png)<br>
-3.  <b>Follow</b> the [import guide](https://pub.dev/packages/bidmad_plugin) in the section 2.1 ~ 2.3 below.<br>
+3.  <b>Follow</b> the [import guide](https://github.com/bidmad/Bidmad-Flutter/blob/main/README_EN.md) in the section 2.1 ~ 2.3 below.<br>
 
